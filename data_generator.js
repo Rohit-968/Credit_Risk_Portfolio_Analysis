@@ -1,4 +1,4 @@
-// Data Generator for McKinsey Credit Risk Portfolio Dashboard
+// Data Generator for Credit Risk Portfolio Dashboard
 // Generates 5,000 customer accounts with realistic credit risk attributes matching the PDF statistics.
 
 // Seeded random number generator (Mulberry32) for repeatability
