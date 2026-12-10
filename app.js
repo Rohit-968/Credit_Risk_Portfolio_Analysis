@@ -1,4 +1,4 @@
-// McKinsey Credit Risk Dashboard Controller & Simulation Engine
+// Credit Risk Dashboard Controller & Simulation Engine
 
 document.addEventListener('DOMContentLoaded', () => {
   // --- STATE ---
@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   document.documentElement.setAttribute('data-theme', activeTheme);
   updateThemeIcon(activeTheme);
 
-  // Simulation Coefficients (McKinsey Value-Impact Model)
+  // Simulation Coefficients (value-impact model)
   const PROFIT_LOW_RISK = 1200;       // Profit from approved low-risk customer
   const LOSS_HIGH_RISK = -800;       // Average default loss from approved high-risk (non-fraud) customer
   const LOSS_FRAUD = -6000;         // Complete principal loss from approved fraud customer
@@ -752,7 +752,7 @@ document.addEventListener('DOMContentLoaded', () => {
     simRiskVolumeChart.update('none');
   }
 
-  // --- MCKINSEY INSIGHTS NARRATIVE GENERATOR ---
+  // --- INSIGHTS NARRATIVE GENERATOR ---
   function updateRecommendationText(minScore, maxLate, maxDti, approvalRate, riskRate, fraudRate, netMargin) {
     let html = '';
     
